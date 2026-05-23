@@ -1,0 +1,63 @@
+# Node.js
+node_modules/
+npm-debug.log
+npm-debug.log.*
+yarn-debug.log
+yarn-error.log
+.npm
+.yarn
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Build artifacts
+build/
+dist/
+.cache/
+coverage/
+
+# React
+build/
+.react
+.cache
+
+# Testing
+.coverage
+.nyc_output
+
+# Miscellaneous
+.env.*.local
+*.pem
+*.key
+*.log
+.prettierignore
+
+# Local-only docs
+TECHNICAL_DOCUMENTATION.md
+INTERVIEW_GUIDE.md
